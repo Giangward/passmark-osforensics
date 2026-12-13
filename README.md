@@ -123,3 +123,4 @@ Yes. The Timeline module merges MFT, registry, and event log timestamps into a s
 OSForensics is a commercial product of Passmark Software. Windows is a trademark of Microsoft Corporation. Feature names and menu paths referenced here follow the current Passmark OSForensics release and may change between versions.
 
 <!-- m:626a15c43c -->
+
